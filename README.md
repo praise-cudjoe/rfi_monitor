@@ -1,4 +1,5 @@
 📡 RFI Monitor — Radio Frequency Interference Detection & Station Mapping
+
 A Python telemetry and geospatial pipeline built to simulate, detect, and map radio frequency interference (RFI) affecting the 32-meter radio telescope at the Ghana Radio Astronomy Observatory (GRAO) in Kuntunse, Accra.
 
 📊 Spectrum & Waterfall Visualization
