@@ -24,25 +24,25 @@ rfi_monitor/
 
 ├── data/
 
-│ └── stations.csv            # Coordinates, frequencies, and power ratings of local emitters & GRAO-01
+│    └── stations.csv                  # Coordinates, frequencies, and power ratings of local emitters & GRAO-01
 
 ├── outputs/
 
-│   ├── spectrum_waterfall.png # Time-frequency spectrogram and power profile
-
-│   └── Kuntunse_rfi_map.html  # Interactive geospatial map of stations and interference zones
+│    ├── spectrum_waterfall.png         # Time-frequency spectrogram and power profile
+ 
+│    └── Kuntunse_rfi_map.html          # Interactive geospatial map of stations and interference zones
 
 ├── src/
 
-│   ├── simulator.py           # Synthetic RF signal and noise-floor generator
+│    ├── simulator.py                   # Synthetic RF signal and noise-floor generator
 
-│   ├── detector.py            # Threshold-based RFI peak detection engine
+│    ├── detector.py                    # Threshold-based RFI peak detection engine
 
-│   └── mapper.py              # Geospatial visualization using GeoPandas & Folium
+│    └── mapper.py                      # Geospatial visualization using GeoPandas & Folium
 
-├── main.py                    # End-to-end execution pipeline
+├── main.py                             # End-to-end execution pipeline
 
-├── requirements.txt           # Python dependencies
+├── requirements.txt                    # Python dependencies
 
 └── README.md
 
