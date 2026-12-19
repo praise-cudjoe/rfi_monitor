@@ -1,0 +1,6 @@
+station_id,name,type,latitude,longitude,frequency_mhz,power_dbm,notes
+GRAO-01,Kuntunse 32m Dish,Observatory,5.7503,-0.3053,5000.0,-120.0,Primary radio telescope receiver
+TWR-01,Amasaman Telecom Mast,Cell Tower,5.7025,-0.2981,4950.0,43.0,Suburban LTE/5G sector antenna
+TWR-02,Nsawam Road Relay,Cell Tower,5.7890,-0.3340,5020.0,46.0,Highway corridor base station
+TWR-03,Pokuase Interchange Hub,Cell Tower,5.6885,-0.2842,5110.0,45.0,High-traffic urban wireless hub
+TWR-04,Medie Industrial Link,Microwave Link,5.7640,-0.3195,4880.0,38.0,Point-to-point backhaul dish

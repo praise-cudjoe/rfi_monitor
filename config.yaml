@@ -1,0 +1,20 @@
+observatory:
+  name: "Ghana Radio Astronomy Observatory (Kuntunse)"
+  latitude: 5.7503
+  longitude: -0.3053
+  elevation_m: 116.0
+
+frequency_band:
+  name: "C-Band (5 Ghz)"
+  start_mhz: 4800.0
+  end_mhz: 5200.0
+  channels: 1024
+
+detection: 
+  z_score_threshold: 3.5
+  isolation_forest_contamination: 0.05
+
+mapping:
+  buffer_radii_km: [2, 5, 10]
+  output_map: "outputs/Kuntunse_rfi_map.html"
+  output_plot: "outputs/spectrum_waterfall.png"
