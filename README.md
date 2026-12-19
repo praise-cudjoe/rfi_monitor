@@ -13,6 +13,7 @@ This pipeline combines digital signal processing (DSP) with geospatial analysis 
 
 🗂️ Repository Structure
 
+
 rfi_monitor/
 ├── data/
 │   └── stations.csv          # Coordinates, frequencies, and power ratings of local emitters & GRAO-01
@@ -26,6 +27,7 @@ rfi_monitor/
 ├── main.py                    # End-to-end execution pipeline
 ├── requirements.txt           # Python dependencies
 └── README.md
+
 
 ⚙️ Installation & Usage
 1. Clone the repository
