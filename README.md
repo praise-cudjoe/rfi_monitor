@@ -65,17 +65,24 @@ python3 main.py
 
 
 🛠️ Tech Stack
+
 • Signal & Data Processing: NumPy, SciPy, Pandas
 • Geospatial Mapping: GeoPandas, Folium
 • Visualization: Matplotlib
 • Environment: Python 3 on Ubuntu (WSL2)
 
 🚀 Roadmap
+
+
 • [ ] Add Free-Space Path Loss (FSPL) attenuation modeling between local masts and GRAO-01
+
 • [ ] Support live IQ data ingestion from RTL-SDR / HackRF hardware
+
 • [ ] Export automated RFI incident logs to JSON/CSV
+
 • [ ] Add frequency-band presets (L-band, C-band, GSM 900/1800, LTE)
 
 👤 Author
+
 Praise Cudjoe — Telecom student and Junior Data analyst.
 Built for RF spectrum monitoring and radio astronomy instrumentation practice.
